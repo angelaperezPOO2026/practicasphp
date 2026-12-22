@@ -1,0 +1,21 @@
+body {
+    font-family: sans-serif;
+    background-color: #F4F7F6;
+    padding: 24px;
+}
+.tabla {
+    border-collapse: collapse;
+    width: 380px;
+    font-family: sans-serif;
+}
+.tabla th, .tabla td {
+    border: 1px solid #167D57;
+    padding: 8px 12px;
+}
+.tabla th {
+    background-color: #167D57;
+    color: #FFFFFF;
+    text-align: left;
+}
+.tabla tr:nth-child(even) {background-color: #F4F7F9;}
+.titulo {font-family: sans-serif; color: #167D57;}

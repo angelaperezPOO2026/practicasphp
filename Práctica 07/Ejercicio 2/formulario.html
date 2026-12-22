@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Pedido por GET</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <div class="caja">
+        <h3 class="titulo">Pedido de material</h3>
+
+        <form action="recibir.php" method="get">
+            <div class="campo">
+                <label for="producto">Producto</label>
+                <input type="text" id="producto"name="producto"
+                required>
+            </div>
+            <div class="campo">
+                <label for="unidades">Unidades</label>
+                <input type="number" id="unidades" name="unidades" required
+                  min="1" required>
+            </div>
+            <div class="campo">
+                <label for="precio">Precio</label>
+                <input type="number" id="precio" name="precio" required
+                   step="any" required>
+            </div>
+            <button type="submit" class="boton">Hacer pedido</button>
+        </form>
+    </div>
+</body>
+</html>

@@ -1,0 +1,13 @@
+body {
+    font-family: sans-serif;
+    background-color: #F4F7F6;
+    padding: 24px;
+}
+.ficha{
+    width: 420px;
+    background-color: #FFFFFF;
+    border: 2px solid #167D57;
+    border-radius: 8px;
+    padding: 16px;
+}
+.ficha h3{margin-top: 0; color: #167D57;}
